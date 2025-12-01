@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "opc.tcp://192.168.100.252:4840/",
+      "url": "opc.tcp://192.168.100.252:4840/",
+      "securityPolicy": "http://opcfoundation.org/UA/SecurityPolicy#Aes256_Sha256_RsaPss",
+      "securityMode": "SignAndEncrypt",
+      "auth": "Anonymous",
+      "serverAppUri": "urn:SIMATIC.S7-1500.OPC-UA.Application:PLC_1",
+      "serverProductUri": "https://www.siemens.com/s7-1500",
+      "lastSuccessUtc": "2025-10-06T17:42:14.9203817Z",
+      "disabled": false,
+      "nickname": "PRIMEIRO"
+    },
+    {
+      "id": "opc.tcp://192.168.100.60:4840/",
+      "url": "opc.tcp://192.168.100.60:4840/",
+      "securityPolicy": "http://opcfoundation.org/UA/SecurityPolicy#Basic256Sha256",
+      "securityMode": "SignAndEncrypt",
+      "auth": "Anonymous",
+      "serverAppUri": "urn:SIMATIC.S7-1500.OPC-UA.Application:PLC_1",
+      "serverProductUri": "https://www.siemens.com/s7-1500",
+      "lastSuccessUtc": "2025-10-07T14:47:19.01822Z",
+      "disabled": false,
+      "nickname": "SEGUNDO"
+    }
+  ]
+}

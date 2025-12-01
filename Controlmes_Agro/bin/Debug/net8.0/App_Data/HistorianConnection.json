@@ -1,0 +1,3 @@
+{
+  "ConnectionString": "Host=192.168.100.69;Port=5432;Username=postgres;Password=admin;Database=postgres;"
+}

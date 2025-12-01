@@ -1,0 +1,334 @@
+[
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.Comum.EmpresaController",
+    "Method": "SaveAsync",
+    "RelativePath": "api/comum/Empresa",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "empresa",
+        "Type": "Controlmes_Agro.Services.ViewModels.Comum_Empresa.SetPerfilEmpresaViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.Comum.EmpresaController",
+    "Method": "GetFirst",
+    "RelativePath": "api/comum/Empresa/get-first",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.Comum.GrupoAcessoController",
+    "Method": "GetAllAsync",
+    "RelativePath": "api/comum/GrupoAcesso/getAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageIndex",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pesquisa",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.Comum.EmpresaController",
+    "Method": "SaveAsync",
+    "RelativePath": "api/comum/PerfilEmpresa",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "empresa",
+        "Type": "Controlmes_Agro.Services.ViewModels.Comum_Empresa.SetPerfilEmpresaViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.Comum.EmpresaController",
+    "Method": "GetFirst",
+    "RelativePath": "api/comum/PerfilEmpresa/get-first",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.Comum.UsuarioController",
+    "Method": "ValidarAcessoAsync",
+    "RelativePath": "api/comum/Usuario/validar-acesso",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "Controlmes_Agro.Services.ViewModels.Comum_Usuario.SetUsuarioAcesso",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.HistorianConnectionController",
+    "Method": "Connect",
+    "RelativePath": "api/historian/connection",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "Controlmes_Agro.Controllers.HistorianConnectionController\u002BHistorianConnectRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaOneShotController",
+    "Method": "Connect",
+    "RelativePath": "api/opcua/connect",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Controlmes_Agro.Controllers.ConnectRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaOneShotController",
+    "Method": "ConnectEnabled",
+    "RelativePath": "api/opcua/connect-enabled",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaDataBlocksController",
+    "Method": "GetFirstLayerByNickname",
+    "RelativePath": "api/opcua/datablocks/{nickname}/first-layer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nickname",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nodeId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "tabela",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "probeVariables",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "debug",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 409
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 503
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaOneShotController",
+    "Method": "Disconnect",
+    "RelativePath": "api/opcua/disconnect",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Controlmes_Agro.Controllers.DisconnectRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaOneShotController",
+    "Method": "ListRegistry",
+    "RelativePath": "api/opcua/registry",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaOneShotController",
+    "Method": "DeleteConnections",
+    "RelativePath": "api/opcua/registry",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Controlmes_Agro.Controllers.DeleteConnectionsRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Controlmes_Agro.Controllers.OpcUaOneShotController",
+    "Method": "GetStatus",
+    "RelativePath": "api/opcua/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "onlyConnected",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

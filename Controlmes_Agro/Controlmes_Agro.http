@@ -1,0 +1,6 @@
+@Controlmes_Agro_HostAddress = http://localhost:5178
+
+GET {{Controlmes_Agro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

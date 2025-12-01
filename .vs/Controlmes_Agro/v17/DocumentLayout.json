@@ -1,0 +1,855 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\controllers\\historianconnectioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\controllers\\historianconnectioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\controllers\\comum\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\controllers\\comum\\empresacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\runtimehistorianconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\runtimehistorianconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\opcuasessionhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\opcuasessionhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\opcuaruntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\opcuaruntime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\opcuaoneshotconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\opcuaoneshotconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\opcuaclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\opcuaclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\iopcuasessionpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\iopcuasessionpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\iopcuaruntimecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\iopcuaruntimecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\ihistorianconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\ihistorianconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\confighistorianconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\confighistorianconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\clpregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\clpregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\repositories\\iperfilempresarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\repositories\\iperfilempresarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\repositories\\igrupoacessorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\repositories\\igrupoacessorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\comum\\usuarioappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\comum\\usuarioappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\controllers\\comum\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\controllers\\comum\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\controllers\\opcuaoneshotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\controllers\\opcuaoneshotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\controllers\\opcuadatablockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\controllers\\opcuadatablockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\controllers\\comum\\grupoacessocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\controllers\\comum\\grupoacessocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\tags\\pgtagslookup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\tags\\pgtagslookup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\app_data\\conexoes_clp.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\app_data\\conexoes_clp.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum_empresa\\parametromodulooutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum_empresa\\parametromodulooutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum_empresa\\parametrogeralviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum_empresa\\parametrogeralviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\listagemresponseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\listagemresponseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\comum\\perfilempresaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\comum\\perfilempresaappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum_empresa\\getperfilempresaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum_empresa\\getperfilempresaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum_empresa\\setperfilempresaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum_empresa\\setperfilempresaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\infrastructure\\cmesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\infrastructure\\cmesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum_grupoacesso\\getgrupoacesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum_grupoacesso\\getgrupoacesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\comum\\grupoacessoappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\comum\\grupoacessoappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\infrastructure\\repositories\\grupoacessorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\infrastructure\\repositories\\grupoacessorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\infrastructure\\repositories\\parametrosgeraisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\infrastructure\\repositories\\parametrosgeraisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\infrastructure\\repositories\\perfilempresarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\infrastructure\\repositories\\perfilempresarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\repositories\\iparametrosgeraisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\repositories\\iparametrosgeraisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\entities\\comum\\parametrogeral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\entities\\comum\\parametrogeral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\entities\\comum\\perfilempresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\entities\\comum\\perfilempresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\comum\\tipopermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\comum\\tipopermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\base\\funcoesuteis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\base\\funcoesuteis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum\\getloginusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum\\getloginusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\services\\viewmodels\\comum_usuario\\setusuarioacesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\services\\viewmodels\\comum_usuario\\setusuarioacesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\infrastructure\\repositories\\grupoacessopermissoesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\infrastructure\\repositories\\grupoacessopermissoesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\infrastructure\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\infrastructure\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\repositories\\igrupoacessopermissoesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\repositories\\igrupoacessopermissoesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\repositories\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\repositories\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\entities\\comum\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\entities\\comum\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\entities\\comum\\grupoacessopermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\entities\\comum\\grupoacessopermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\domain\\entities\\comum\\grupoacesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\domain\\entities\\comum\\grupoacesso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\opcua\\iruntimesessionaccessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\opcua\\iruntimesessionaccessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\bin\\Debug\\net8.0\\App_Data\\Conexoes_CLP.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controlmes_Agro\\bin\\Debug\\net8.0\\App_Data\\Conexoes_CLP.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|c:\\users\\danilo\\source\\repos\\controlmes_agro\\controlmes_agro\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BAC950F6-1764-48C7-8BD4-69D8F4076AC1}|Controlmes_Agro\\Controlmes_Agro.csproj|solutionrelative:controlmes_agro\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OpcUaRuntime.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaRuntime.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\OpcUaRuntime.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaRuntime.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\OpcUaRuntime.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAgwB8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:29:38.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OpcUaSessionHost.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaSessionHost.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\OpcUaSessionHost.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaSessionHost.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\OpcUaSessionHost.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAgwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:29:00.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RuntimeHistorianConnectionProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\RuntimeHistorianConnectionProvider.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\RuntimeHistorianConnectionProvider.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\RuntimeHistorianConnectionProvider.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\RuntimeHistorianConnectionProvider.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwBQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:12:14.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpresaController.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\Comum\\EmpresaController.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Controllers\\Comum\\EmpresaController.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\Comum\\EmpresaController.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Controllers\\Comum\\EmpresaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:42:51.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HistorianConnectionController.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\HistorianConnectionController.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Controllers\\HistorianConnectionController.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\HistorianConnectionController.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Controllers\\HistorianConnectionController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwDgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:12:37.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OpcUaOneShotConnector.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaOneShotConnector.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\OpcUaOneShotConnector.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaOneShotConnector.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\OpcUaOneShotConnector.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAwwLgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T19:28:47.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OpcUaClientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaClientFactory.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\OpcUaClientFactory.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\OpcUaClientFactory.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\OpcUaClientFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:28:32.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOpcUaSessionPool.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\IOpcUaSessionPool.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\IOpcUaSessionPool.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\IOpcUaSessionPool.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\IOpcUaSessionPool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:28:07.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IOpcUaRuntimeControl.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\IOpcUaRuntimeControl.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\IOpcUaRuntimeControl.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\IOpcUaRuntimeControl.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\IOpcUaRuntimeControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T19:08:14.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IHistorianConnectionProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\IHistorianConnectionProvider.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\IHistorianConnectionProvider.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\IHistorianConnectionProvider.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\IHistorianConnectionProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:19:47.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConfigHistorianConnectionProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ConfigHistorianConnectionProvider.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ConfigHistorianConnectionProvider.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ConfigHistorianConnectionProvider.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ConfigHistorianConnectionProvider.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:42:12.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClpRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ClpRegistry.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ClpRegistry.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ClpRegistry.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ClpRegistry.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAgwBgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T14:24:23.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPerfilEmpresaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IPerfilEmpresaRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Repositories\\IPerfilEmpresaRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IPerfilEmpresaRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Repositories\\IPerfilEmpresaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:38:43.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IGrupoAcessoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:44:20.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuarioAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\UsuarioAppService.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\Comum\\UsuarioAppService.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\UsuarioAppService.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\Comum\\UsuarioAppService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwE0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:54:46.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OpcUaOneShotController.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\OpcUaOneShotController.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Controllers\\OpcUaOneShotController.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\OpcUaOneShotController.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Controllers\\OpcUaOneShotController.cs",
+              "ViewState": "AgIAAFQBAAAAAAAAAAAkwGIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T19:28:33.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OpcUaDataBlocksController.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\OpcUaDataBlocksController.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Controllers\\OpcUaDataBlocksController.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\OpcUaDataBlocksController.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Controllers\\OpcUaDataBlocksController.cs",
+              "ViewState": "AgIAAJoBAAAAAAAAAAAYwKEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:15:51.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\Comum\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Controllers\\Comum\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\Comum\\UsuarioController.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Controllers\\Comum\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:55:48.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PgTagsLookup.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Tags\\PgTagsLookup.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\Tags\\PgTagsLookup.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Tags\\PgTagsLookup.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\Tags\\PgTagsLookup.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:43:05.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Program.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Program.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Program.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Program.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAgwHQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:25:55.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GrupoAcessoController.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\Comum\\GrupoAcessoController.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Controllers\\Comum\\GrupoAcessoController.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Controllers\\Comum\\GrupoAcessoController.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Controllers\\Comum\\GrupoAcessoController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:46:45.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\appsettings.json",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\appsettings.json",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\appsettings.json",
+              "RelativeToolTip": "Controlmes_Agro\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T12:25:48.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Conexoes_CLP.json",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\App_Data\\Conexoes_CLP.json",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\App_Data\\Conexoes_CLP.json",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\App_Data\\Conexoes_CLP.json",
+              "RelativeToolTip": "Controlmes_Agro\\App_Data\\Conexoes_CLP.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T16:45:11.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ListagemResponseResult.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\ListagemResponseResult.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\ListagemResponseResult.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\ListagemResponseResult.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\ListagemResponseResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:42:37.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ParametroGeralViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroGeralViewModel.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroGeralViewModel.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroGeralViewModel.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroGeralViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:41:39.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PerfilEmpresaAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\PerfilEmpresaAppService.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\Comum\\PerfilEmpresaAppService.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\PerfilEmpresaAppService.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\Comum\\PerfilEmpresaAppService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAlwGkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:42:25.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ParametroModuloOutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroModuloOutViewModel.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroModuloOutViewModel.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroModuloOutViewModel.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\ParametroModuloOutViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:59:46.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GetPerfilEmpresaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\GetPerfilEmpresaViewModel.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\GetPerfilEmpresaViewModel.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\GetPerfilEmpresaViewModel.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\GetPerfilEmpresaViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:42:03.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SetPerfilEmpresaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\SetPerfilEmpresaViewModel.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\SetPerfilEmpresaViewModel.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\SetPerfilEmpresaViewModel.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum_Empresa\\SetPerfilEmpresaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:38:00.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CmesDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\CmesDbContext.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Infrastructure\\CmesDbContext.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\CmesDbContext.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Infrastructure\\CmesDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:39:12.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PerfilEmpresaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\PerfilEmpresaRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Infrastructure\\Repositories\\PerfilEmpresaRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\PerfilEmpresaRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Infrastructure\\Repositories\\PerfilEmpresaRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:39:37.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GetGrupoAcesso.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_GrupoAcesso\\GetGrupoAcesso.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum_GrupoAcesso\\GetGrupoAcesso.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_GrupoAcesso\\GetGrupoAcesso.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum_GrupoAcesso\\GetGrupoAcesso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:43:35.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GrupoAcessoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:45:28.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GrupoAcessoAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\GrupoAcessoAppService.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\Comum\\GrupoAcessoAppService.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\GrupoAcessoAppService.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\Comum\\GrupoAcessoAppService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:46:13.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ParametrosGeraisRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\ParametrosGeraisRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Infrastructure\\Repositories\\ParametrosGeraisRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\ParametrosGeraisRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Infrastructure\\Repositories\\ParametrosGeraisRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:22.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IParametrosGeraisRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IParametrosGeraisRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Repositories\\IParametrosGeraisRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IParametrosGeraisRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Repositories\\IParametrosGeraisRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:39:03.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ParametroGeral.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\ParametroGeral.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Entities\\Comum\\ParametroGeral.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\ParametroGeral.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Entities\\Comum\\ParametroGeral.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:38:18.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PerfilEmpresa.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\PerfilEmpresa.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Entities\\Comum\\PerfilEmpresa.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\PerfilEmpresa.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Entities\\Comum\\PerfilEmpresa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:37:59.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TipoPermissao.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\TipoPermissao.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\Comum\\TipoPermissao.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\Comum\\TipoPermissao.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\Comum\\TipoPermissao.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:54:19.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FuncoesUteis.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Base\\FuncoesUteis.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Base\\FuncoesUteis.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Base\\FuncoesUteis.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Base\\FuncoesUteis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:53:15.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "GetLoginUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum\\GetLoginUsuario.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum\\GetLoginUsuario.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum\\GetLoginUsuario.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum\\GetLoginUsuario.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:52:25.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SetUsuarioAcesso.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Usuario\\SetUsuarioAcesso.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Services\\ViewModels\\Comum_Usuario\\SetUsuarioAcesso.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Services\\ViewModels\\Comum_Usuario\\SetUsuarioAcesso.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Services\\ViewModels\\Comum_Usuario\\SetUsuarioAcesso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:51:21.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GrupoAcessoPermissoesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoPermissoesRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoPermissoesRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoPermissoesRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Infrastructure\\Repositories\\GrupoAcessoPermissoesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:48:43.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:47:15.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IGrupoAcessoPermissoesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoPermissoesRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoPermissoesRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoPermissoesRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Repositories\\IGrupoAcessoPermissoesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:45:24.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Repositories\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Repositories\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Repositories\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:44:27.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\Usuario.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Entities\\Comum\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\Usuario.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Entities\\Comum\\Usuario.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:37:43.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GrupoAcessoPermissao.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcessoPermissao.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcessoPermissao.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcessoPermissao.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcessoPermissao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:37:27.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GrupoAcesso.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcesso.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcesso.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcesso.cs",
+              "RelativeToolTip": "Controlmes_Agro\\Domain\\Entities\\Comum\\GrupoAcesso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:37:13.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IRuntimeSessionAccessor.cs",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\OpcUa\\IRuntimeSessionAccessor.cs",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\OpcUa\\IRuntimeSessionAccessor.cs",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\OpcUa\\IRuntimeSessionAccessor.cs",
+              "RelativeToolTip": "Controlmes_Agro\\OpcUa\\IRuntimeSessionAccessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:43:17.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Conexoes_CLP.json",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\bin\\Debug\\net8.0\\App_Data\\Conexoes_CLP.json",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\bin\\Debug\\net8.0\\App_Data\\Conexoes_CLP.json",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\bin\\Debug\\net8.0\\App_Data\\Conexoes_CLP.json",
+              "RelativeToolTip": "Controlmes_Agro\\bin\\Debug\\net8.0\\App_Data\\Conexoes_CLP.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-20T16:48:19.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Controlmes_Agro\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Danilo\\source\\repos\\Controlmes_Agro\\Controlmes_Agro\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Controlmes_Agro\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T11:15:23.108Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
